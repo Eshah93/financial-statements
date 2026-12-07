@@ -26,6 +26,16 @@ function Home() {
             Balance Sheet
           </Link>
         </li>
+        <li>
+          <a
+            href="https://db-sales-lilac.vercel.app"
+            target="_blank"
+            rel="noreferrer"
+            className="underline decoration-brand underline-offset-4 hover:text-ink"
+          >
+            DB Sales
+          </a>
+        </li>
       </ul>
     </div>
   )
