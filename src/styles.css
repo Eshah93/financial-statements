@@ -13,3 +13,20 @@
 
 html { color-scheme: dark; }
 body { @apply bg-page text-ink antialiased; }
+
+@theme {
+  --font-body: "IBM Plex Sans", Arial, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+  }
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible {
+    outline: 3px solid var(--color-accent, #ff80ab);
+    outline-offset: 4px;
+  }
+}
