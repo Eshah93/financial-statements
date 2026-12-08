@@ -23,7 +23,7 @@ function RootLayout() {
             <Link to="/" className="font-display text-xl">
               Kissena Baked Goods
             </Link>
-            <nav className="flex flex-wrap gap-6">
+            <nav className="flex flex-wrap gap-6" aria-label="Site menu">
               <Link
                 to="/"
                 className="text-ink-soft hover:text-ink"
