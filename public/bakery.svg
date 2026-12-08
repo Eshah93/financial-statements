@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="bakery-art-title bakery-art-desc">
+  <title id="bakery-art-title">Bread on cooling shelves</title>
+  <desc id="bakery-art-desc">An illustration of seven scored loaves on three metal cooling shelves.</desc>
+  <defs>
+    <linearGradient id="bakery-art-loaf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#AAB6C7"/>
+    </linearGradient>
+    <linearGradient id="bakery-art-steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3399FF"/>
+      <stop offset="0.5" stop-color="#AAB6C7"/>
+      <stop offset="1" stop-color="#3399FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="25" y="25" width="950" height="450" rx="22" fill="#202936" stroke="#65758A" stroke-width="2"/>
+  <path d="M125 95V420 M875 95V420 M125 180H875 M125 290H875 M125 400H875" fill="none" stroke="url(#bakery-art-steel)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M145 195H855 M145 305H855 M145 415H855" fill="none" stroke="#AAB6C7" stroke-width="2"/>
+  <ellipse cx="255" cy="168" rx="91" ry="10" fill="#101722" opacity="0.65"/>
+  <path d="M167 159C167 89 343 89 343 159Q255 186 167 159Z" fill="url(#bakery-art-loaf)" stroke="#F8FAFC" stroke-width="2"/>
+  <path d="M207 122l14 19 M247 113l14 20 M287 120l14 19" fill="none" stroke="#FF80AB" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="500" cy="168" rx="91" ry="10" fill="#101722" opacity="0.65"/>
+  <path d="M412 159C412 89 588 89 588 159Q500 186 412 159Z" fill="url(#bakery-art-loaf)" stroke="#F8FAFC" stroke-width="2"/>
+  <path d="M452 122l14 19 M492 113l14 20 M532 120l14 19" fill="none" stroke="#FF80AB" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="745" cy="168" rx="91" ry="10" fill="#101722" opacity="0.65"/>
+  <path d="M657 159C657 89 833 89 833 159Q745 186 657 159Z" fill="url(#bakery-art-loaf)" stroke="#F8FAFC" stroke-width="2"/>
+  <path d="M697 122l14 19 M737 113l14 20 M777 120l14 19" fill="none" stroke="#FF80AB" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="375" cy="278" rx="91" ry="10" fill="#101722" opacity="0.65"/>
+  <path d="M287 269C287 199 463 199 463 269Q375 296 287 269Z" fill="url(#bakery-art-loaf)" stroke="#F8FAFC" stroke-width="2"/>
+  <path d="M327 232l14 19 M367 223l14 20 M407 230l14 19" fill="none" stroke="#FF80AB" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="625" cy="278" rx="91" ry="10" fill="#101722" opacity="0.65"/>
+  <path d="M537 269C537 199 713 199 713 269Q625 296 537 269Z" fill="url(#bakery-art-loaf)" stroke="#F8FAFC" stroke-width="2"/>
+  <path d="M577 232l14 19 M617 223l14 20 M657 230l14 19" fill="none" stroke="#FF80AB" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="255" cy="388" rx="91" ry="10" fill="#101722" opacity="0.65"/>
+  <path d="M167 379C167 309 343 309 343 379Q255 406 167 379Z" fill="url(#bakery-art-loaf)" stroke="#F8FAFC" stroke-width="2"/>
+  <path d="M207 342l14 19 M247 333l14 20 M287 340l14 19" fill="none" stroke="#FF80AB" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="745" cy="388" rx="91" ry="10" fill="#101722" opacity="0.65"/>
+  <path d="M657 379C657 309 833 309 833 379Q745 406 657 379Z" fill="url(#bakery-art-loaf)" stroke="#F8FAFC" stroke-width="2"/>
+  <path d="M697 342l14 19 M737 333l14 20 M777 340l14 19" fill="none" stroke="#FF80AB" stroke-width="5" stroke-linecap="round"/>
+  <path d="M240 62q10-17 0-33 M500 62q10-17 0-33 M760 62q10-17 0-33" fill="none" stroke="#D5DEEA" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+</svg>
