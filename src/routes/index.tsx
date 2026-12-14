@@ -23,10 +23,6 @@ function Home() {
         >
           Astoria, Queens, New York
         </a>
-        .{" "}
-        <a href="https://db-sales-lilac.vercel.app" target="_blank" rel="noopener noreferrer" className="underline">
-          DB Sales
-        </a>
         . It sells a wholesale line and accepts custom cake orders, including weddings.{" "}
         <span>(The location link opens a new tab.)</span>
       </p>
