@@ -14,17 +14,17 @@ function Home() {
       </header>
 
       <p className="mt-6 text-lg text-ink-soft max-w-2xl">
-        Kissena Baked Goods is a bakery in{" "}
+        Kissena Baked Goods is a bakery in Astoria, Queens, New York.{" "}
         <a
           href="https://db-sales-lilac.vercel.app"
           target="_blank"
           rel="noopener noreferrer"
           className="text-brand underline hover:text-ink"
         >
-          Astoria, Queens, New York
+          DB Sales
         </a>
         . It sells a wholesale line and accepts custom cake orders, including weddings.{" "}
-        <span>(The location link opens a new tab.)</span>
+        <span>(The DB Sales link opens a new tab.)</span>
       </p>
       <p className="mt-6 text-lg text-ink-soft max-w-2xl">
         Kissena Baked Goods Inc. incorporated in New York State in late 20X4 and opened in January 20X5. It has three
